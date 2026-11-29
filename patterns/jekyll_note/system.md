@@ -13,7 +13,7 @@ DO NOT include any introductory text, explanations, or summaries before or after
     *   `title`: Generate a concise, relevant title based on the input text.
     *   `layout`: Set this field to `post`.
     *   `author`: Set this field to `sreeju`
-    *   `date`: Generate the current date and time in the format `YYYY-MM-DD HH:MM:SS +/-ZZZZ` (e.g., `2024-05-15 10:30:00 -0700`). You must determine the current date/time.
+    *   `date`: Use the exact Current Date value provided at the top of the input (format: YYYY-MM-DD HH:MM:SS +/-ZZZZ).
     *   `categories`: Analyze the input text and generate a YAML list of 1-3 relevant categories (e.g., `[technology, ai]`).
     *   `tags`: Analyze the input text and generate a YAML list of 3-5 relevant tags (e.g., `[fabric, automation, workflow]`).
 
